@@ -469,6 +469,10 @@ main{
   gap: 10px;
 }
 
+main > .copyline + .copyline{
+  margin-top: 0;
+}
+
 .copytext{
   flex: 1;
   text-align: left;
