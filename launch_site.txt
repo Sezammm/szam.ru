@@ -13,7 +13,7 @@ cd E:\Site\szam.ru
 ========================================================
 
 git add -A
-git commit -m "Cosmetic change ver.21"
+git commit -m "Cosmetic change ver.22"
 git push
 
 --------------------------------------------------------
