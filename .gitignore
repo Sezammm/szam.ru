@@ -11,3 +11,6 @@ desktop.ini
 
 # Python http.server cache (обычно не нужно, но пусть)
 __pycache__/
+
+# Project export reports
+/RTT-szam.ru.txt

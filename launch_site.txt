@@ -34,3 +34,6 @@ git ls-files |
     Get-Content -LiteralPath $_ -Raw -Encoding UTF8
   } |
   Set-Content -Encoding UTF8 RTT-szam.ru.txt
+
+Для полного сбора RTT
+  d:\Install\RTT-szam.ru\
